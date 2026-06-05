@@ -6,6 +6,7 @@ import SavedResultsPage from './components/SavedResultsPage';
 import PricingPage from './components/PricingPage';
 import { UserState } from './types';
 import { Flame, Sparkles, BookOpen, Layers } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<string>('home');
@@ -58,6 +59,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-transparent transition-colors flex flex-col justify-between relative text-gray-900 dark:text-zinc-100">
+      <Analytics />
       <div className="mesh-bg" />
       
       {/* Top Main Navigation header */}
